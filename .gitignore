@@ -1,0 +1,27 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Conda / virtual environments
+env/
+.venv/
+*.env
+
+# Data and models (large files)
+data/
+chroma_db/
+docs/
+
+# Secret / config files
+sshkey
+sshkey.pub
+.webui_secret_key
+
+# VS Code settings
+.vscode/
+
+# macOS system files
+.DS_Store
+
